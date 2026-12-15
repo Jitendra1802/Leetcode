@@ -170,6 +170,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0007-reverse-integer](https://github.com/Jitendra1802/Leetcode/tree/master/0007-reverse-integer) |
 | [0043-multiply-strings](https://github.com/Jitendra1802/Leetcode/tree/master/0043-multiply-strings) |
 | [0066-plus-one](https://github.com/Jitendra1802/Leetcode/tree/master/0066-plus-one) |
 | [0089-gray-code](https://github.com/Jitendra1802/Leetcode/tree/master/0089-gray-code) |
