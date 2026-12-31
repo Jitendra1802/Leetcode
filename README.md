@@ -174,6 +174,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Graph Theory
 |  |
 | ------- |
+| [1791-find-center-of-star-graph](https://github.com/Jitendra1802/Leetcode/tree/master/1791-find-center-of-star-graph) |
 | [2076-process-restricted-friend-requests](https://github.com/Jitendra1802/Leetcode/tree/master/2076-process-restricted-friend-requests) |
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/Jitendra1802/Leetcode/tree/master/3532-path-existence-queries-in-a-graph-i) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/Jitendra1802/Leetcode/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
